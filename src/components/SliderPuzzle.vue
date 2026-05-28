@@ -29,15 +29,15 @@ import moment from "moment";
 // correct order of array of puzzle images
 // to be compared with user's ordered array of puzzle images
 const correctPuzzleArray = [
-  "image_part_001.jpg",
-  "image_part_002.jpg",
-  "image_part_003.jpg",
-  "image_part_004.jpg",
-  "image_part_005.jpg",
-  "image_part_006.jpg",
-  "image_part_007.jpg",
-  "image_part_008.jpg",
-  "image_part_009.jpg",
+  "part_1.jpg",
+  "part_2.jpg",
+  "part_3.jpg",
+  "part_4.jpg",
+  "part_5.jpg",
+  "part_6.jpg",
+  "part_7.jpg",
+  "part_8.jpg",
+  "part_9.jpg",
 ];
 
 export default {
